@@ -1,1 +1,1 @@
-Which product-country combination generates the most profit, and how has it evolved over time?
+Which product and country generate the most profit, and how has it evolved over time?
